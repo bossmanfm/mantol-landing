@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mantol Mak Endah — Legit, Lumer, Bikin Nagih!</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, sans-serif; background: #fff8f0; color: #333; }
+
+        /* Hero */
+        .hero {
+            background: linear-gradient(135deg, #ff9a56 0%, #ff6b6b 100%);
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+        .hero h1 { font-size: 3rem; margin-bottom: 10px; }
+        .hero p { font-size: 1.3rem; opacity: 0.9; }
+        .hero .badge { display: inline-block; background: rgba(255,255,255,0.2); padding: 5px 15px; border-radius: 20px; margin-top: 15px; font-size: 0.9rem; }
+
+        /* Produk */
+        .section { max-width: 900px; margin: 0 auto; padding: 60px 20px; }
+        .section h2 { text-align: center; font-size: 2rem; margin-bottom: 30px; color: #e85d3a; }
+
+        .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px; }
+        .card {
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            transition: transform 0.2s;
+        }
+        .card:hover { transform: translateY(-5px); }
+        .card-img { height: 180px; display: flex; align-items: center; justify-content: center; font-size: 5rem; }
+        .card-body { padding: 20px; }
+        .card-body h3 { margin-bottom: 8px; }
+        .card-body .price { color: #e85d3a; font-weight: bold; font-size: 1.3rem; }
+        .card-body .old-price { text-decoration: line-through; color: #999; font-size: 0.9rem; margin-left: 8px; }
+        .card-body p { color: #666; margin-top: 8px; font-size: 0.95rem; }
+
+        /* Testimoni */
+        .testimonials { background: #fff3ea; padding: 60px 20px; }
+        .testimonials-inner { max-width: 700px; margin: 0 auto; }
+        .testi { background: white; padding: 20px; border-radius: 12px; margin-bottom: 15px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        .testi .stars { color: #f5a623; }
+        .testi p { margin-top: 8px; font-style: italic; }
+        .testi .name { margin-top: 10px; font-weight: bold; color: #888; font-size: 0.85rem; }
+
+        /* CTA */
+        .cta { text-align: center; padding: 60px 20px; background: #e85d3a; color: white; }
+        .cta h2 { margin-bottom: 15px; }
+        .cta p { margin-bottom: 25px; opacity: 0.9; }
+        .btn {
+            display: inline-block;
+            background: #25d366;
+            color: white;
+            padding: 15px 35px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: bold;
+            transition: background 0.2s;
+        }
+        .btn:hover { background: #1da851; }
+
+        /* Footer */
+        footer { text-align: center; padding: 20px; background: #333; color: #999; font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+
+    <div class="hero">
+        <h1>🥥 Mantol Mak Endah</h1>
+        <p>Mantel Tapai Oblong — Legit di Luar, Lumer di Dalam!</p>
+        <div class="badge">🔥 Sudah 5000+ box terjual bulan ini</div>
+    </div>
+
+    <div class="section">
+        <h2>Pilihan Varian</h2>
+        <div class="products">
+            <div class="card">
+                <div class="card-img" style="background:#ffe0b2;">🥥</div>
+                <div class="card-body">
+                    <h3>Mantol Original</h3>
+                    <span class="price">Rp 25.000</span>
+                    <span class="old-price">Rp 35.000</span>
+                    <p>Rasa tapai klasik yang bikin nostalgia. 10 pcs per box.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img" style="background:#f8bbd0;">🍓</div>
+                <div class="card-body">
+                    <h3>Mantol Strawberry</h3>
+                    <span class="price">Rp 30.000</span>
+                    <span class="old-price">Rp 40.000</span>
+                    <p>Varian kekinian! Manis asam segar. 10 pcs per box.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img" style="background:#c8e6c9;">🍵</div>
+                <div class="card-body">
+                    <h3>Mantol Matcha</h3>
+                    <span class="price">Rp 32.000</span>
+                    <span class="old-price">Rp 42.000</span>
+                    <p>Matcha premium, pahit manis sempurna. 10 pcs per box.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img" style="background:#d7ccc8;">🍫</div>
+                <div class="card-body">
+                    <h3>Mantol Cokelat</h3>
+                    <span class="price">Rp 30.000</span>
+                    <span class="old-price">Rp 40.000</span>
+                    <p>Cokelat lumer yang bikin ketagihan. 10 pcs per box.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="testimonials">
+        <div class="testimonials-inner">
+            <h2 style="text-align:center; margin-bottom:30px; color:#e85d3a;">Apa Kata Mereka?</h2>
+            <div class="testi">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>"Gila enak banget! Baru buka box langsung abis setengah. Anak-anak rebutan."</p>
+                <div class="name">— Dini, Jakarta</div>
+            </div>
+            <div class="testi">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>"Yang matcha juara. Udah order 3 kali, gak pernah kecewa."</p>
+                <div class="name">— Rizky, Bandung</div>
+            </div>
+            <div class="testi">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>"Buat oleh-oleh kantor, semua minta link beli. Mantap!"</p>
+                <div class="name">— Sari, Surabaya</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="cta">
+        <h2>Yuk, Order Sekarang!</h2>
+        <p>Gratis ongkir untuk pembelian 3 box ke atas. Stok terbatas tiap hari.</p>
+        <a href="https://wa.me/6281234567890?text=Halo%20Mak%20Endah%2C%20saya%20mau%20order%20mantol!" class="btn">📲 Order via WhatsApp</a>
+    </div>
+
+    <footer>
+        <p>© 2026 Mantol Mak Endah — Dibuat dengan ❤️ di Garut</p>
+    </footer>
+
+</body>
+</html>
